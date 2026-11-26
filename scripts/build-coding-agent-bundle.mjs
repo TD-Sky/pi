@@ -9,7 +9,8 @@ import { build } from "esbuild";
 const scriptDir = dirname(fileURLToPath(import.meta.url));
 const repoRoot = resolve(scriptDir, "..");
 const codingAgentDir = join(repoRoot, "packages", "coding-agent");
-const aiDistDir = join(repoRoot, "packages", "ai", "dist");
+const aiPackageDir = join(repoRoot, "packages", "ai");
+const aiDistDir = join(aiPackageDir, "dist");
 const codingAgentDistDir = join(codingAgentDir, "dist");
 const bundleDir = join(codingAgentDistDir, "bundle");
 const banner = {
@@ -69,7 +70,9 @@ const httpsProxyAgentNamedExportPlugin = {
 			() => ({
 				contents: 'export { HttpsProxyAgent } from "https-proxy-agent";',
 				loader: "js",
-				resolveDir: repoRoot,
+				// Resolve from the package that depends on https-proxy-agent, so the lookup also works
+				// where workspaces are linked instead of hoisted into the repository root.
+				resolveDir: aiPackageDir,
 			}),
 		);
 	},

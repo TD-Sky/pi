@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "revisionFormat": 2,
+  "entries": {
+    "topology/peer-seq/3": {
+      "key": "topology/peer-seq/3",
+      "value": {
+        "format": 1,
+        "next": 2
+      },
+      "version": 5,
+      "updatedAt": 1795664556730,
+      "updatedBy": {
+        "id": "session:01a215f2-40a3-7663-9f82-da1fffd16731",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a215f2-40a3-7663-9f82-da1fffd16731"
+      }
+    },
+    "topology/tombstones/17aeddc60041e6fa880326afca3ca3a4572ecbebe90cf3338f50f1d76f868549": {
+      "key": "topology/tombstones/17aeddc60041e6fa880326afca3ca3a4572ecbebe90cf3338f50f1d76f868549",
+      "value": {
+        "format": 1,
+        "id": "session:01a215b9-8390-76ce-8278-859b2d036178",
+        "kind": "root",
+        "rootId": "session:01a215b9-8390-76ce-8278-859b2d036178",
+        "ownerHostId": "session:01a215b9-8390-76ce-8278-859b2d036178",
+        "ownerIdentityId": "session:01a215b9-8390-76ce-8278-859b2d036178",
+        "ownerIncarnation": "9d6fbb7e-8e16-4ffb-97f3-b5622167cf4e",
+        "name": "main",
+        "label": "DUR-1",
+        "cwd": "/home/fool/Desktop/code/repo/ts/pi/packages/durable",
+        "sessionId": "01a215b9-8390-76ce-8278-859b2d036178",
+        "status": "stopped",
+        "startedAt": 1795660865577,
+        "lastSeenAt": 1795661948270
+      },
+      "version": 659,
+      "updatedAt": 1795661948270,
+      "updatedBy": {
+        "id": "session:01a215b9-8390-76ce-8278-859b2d036178",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a215b9-8390-76ce-8278-859b2d036178"
+      }
+    },
+    "topology/tombstones/c6998f3c96e4b43cb730e93bcd5d9b63ee5293fb90168fe3c07245e6349bd405": {
+      "key": "topology/tombstones/c6998f3c96e4b43cb730e93bcd5d9b63ee5293fb90168fe3c07245e6349bd405",
+      "value": {
+        "format": 1,
+        "id": "session:01a215f2-40a3-7663-9f82-da1fffd16731",
+        "kind": "root",
+        "rootId": "session:01a215f2-40a3-7663-9f82-da1fffd16731",
+        "ownerHostId": "session:01a215f2-40a3-7663-9f82-da1fffd16731",
+        "ownerIdentityId": "session:01a215f2-40a3-7663-9f82-da1fffd16731",
+        "ownerIncarnation": "24b77dd7-9978-4959-9614-7c313c6e38f9",
+        "name": "main",
+        "label": "PI-2",
+        "cwd": "/home/fool/Desktop/code/repo/ts/pi",
+        "sessionId": "01a215f2-40a3-7663-9f82-da1fffd16731",
+        "status": "stopped",
+        "startedAt": 1795664556689,
+        "lastSeenAt": 1795698643903
+      },
+      "version": 21126,
+      "updatedAt": 1795698643903,
+      "updatedBy": {
+        "id": "session:01a215f2-40a3-7663-9f82-da1fffd16731",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a215f2-40a3-7663-9f82-da1fffd16731"
+      }
+    }
+  },
+  "highWater": 21128,
+  "versions": {
+    "sessions/01a215b9-8390-76ce-8278-859b2d036178": 219,
+    "topology/participants/17aeddc60041e6fa880326afca3ca3a4572ecbebe90cf3338f50f1d76f868549": 221,
+    "topology/hosts/17aeddc60041e6fa880326afca3ca3a4572ecbebe90cf3338f50f1d76f868549": 222,
+    "topology/peer-seq/3": 5,
+    "topology/tombstones/17aeddc60041e6fa880326afca3ca3a4572ecbebe90cf3338f50f1d76f868549": 659,
+    "sessions/01a215f2-40a3-7663-9f82-da1fffd16731": 7482,
+    "topology/participants/c6998f3c96e4b43cb730e93bcd5d9b63ee5293fb90168fe3c07245e6349bd405": 7484,
+    "topology/hosts/c6998f3c96e4b43cb730e93bcd5d9b63ee5293fb90168fe3c07245e6349bd405": 7485,
+    "topology/tombstones/c6998f3c96e4b43cb730e93bcd5d9b63ee5293fb90168fe3c07245e6349bd405": 21126
+  },
+  "tombstoneOrder": [
+    "sessions/01a215b9-8390-76ce-8278-859b2d036178",
+    "topology/participants/17aeddc60041e6fa880326afca3ca3a4572ecbebe90cf3338f50f1d76f868549",
+    "topology/hosts/17aeddc60041e6fa880326afca3ca3a4572ecbebe90cf3338f50f1d76f868549",
+    "sessions/01a215f2-40a3-7663-9f82-da1fffd16731",
+    "topology/participants/c6998f3c96e4b43cb730e93bcd5d9b63ee5293fb90168fe3c07245e6349bd405",
+    "topology/hosts/c6998f3c96e4b43cb730e93bcd5d9b63ee5293fb90168fe3c07245e6349bd405"
+  ]
+}
